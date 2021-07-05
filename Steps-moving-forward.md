@@ -53,7 +53,7 @@ for x in range(0, 5):
 
 Which could potentially be this, in VerboseLang:
 ```
-repeat the following five times, with a counter starting at zero:
+start a counter at zero, then repeat the following five times:
     show the counter
 ```
 
