@@ -2,6 +2,8 @@ Lay out the groundwork for what needs to be done:
 
 An open issue for this topic is also found [here](../issues/1)
 
+And a project board for the syntax can be found [here](../projects/1)
+
 Steps moving forward
 
 
