@@ -129,15 +129,15 @@ Build the python scripts that will make this language work
 
 This depends on the technical details above, but should loosley follow this order:
 1. A Lexer (or tokeniser) that converts a plaintext file into tokens that represent language syntax.
-  * ie: `x = 5; print(x + 4)` becomes `[IDENTIFIER:x, EQUAL, NUMBER:5, IDENTIFIER:print, LEFTBRACE, IDENTIFIER:x, PLUS, NUMBER:4, RIGHTBRACE]`
-  * Tokenised script is much easier to work with, compared to a plaintext file.
+    * ie: `x = 5; print(x + 4)` becomes `[IDENTIFIER:x, EQUAL, NUMBER:5, IDENTIFIER:print, LEFTBRACE, IDENTIFIER:x, PLUS, NUMBER:4, RIGHTBRACE]`
+    * Tokenised script is much easier to work with, compared to a plaintext file.
 2. A Parser that takes the tokens, and converts them into an intermediate representation (Abstract syntax, or bytecode) that is easier to execute.
-  * ie: `[IDENTIFIER:x, EQUAL, NUMBER:5, IDENTIFIER:print, LEFTBRACE, IDENTIFIER:x, PLUS, NUMBER:4, RIGHTBRACE]` becomes:
-    * `[variable_declaration("x", 5), function_call("print", operation("add", variable_fetch("x"), 4))]` in a tree walk environment.
-    * `[Declare, x, 5, Function, Print, Add, x, 4]` in a bytecode environment
+    * ie: `[IDENTIFIER:x, EQUAL, NUMBER:5, IDENTIFIER:print, LEFTBRACE, IDENTIFIER:x, PLUS, NUMBER:4, RIGHTBRACE]` becomes:
+      * `[variable_declaration("x", 5), function_call("print", operation("add", variable_fetch("x"), 4))]` in a tree walk environment.
+      * `[Declare, x, 5, Function, Print, Add, x, 4]` in a bytecode environment
 3. A compiler that takes the intermediate representation, and checks all variables and the like, to ensure the code can run.
 4. An interpreter that executes the intermediate representation.
-* Note: If the language is interpreted, steps 3 and 4 are done at the same time, by the same script.
+    * Note: If the language is interpreted, steps 3 and 4 are done at the same time, by the same script.
 
 And a testing suite that compares equivalent python scripts to this language, so we can ensure behaviour is correct.
 ie: if this language uses `show hello world` to print to the screen, then it should give the same result as python's `print("hello world")`
