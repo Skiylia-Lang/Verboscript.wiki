@@ -17,9 +17,9 @@ What does this language have?
 
 # Verbose, Verbose, Verbose
 
-This language is based on the concept of plain english. Anyone should be able to read through and understand, irrespective of experience as some programing languages can be difficult to understand at face value:
+The entire concept for this language is plain english representation. Anyone, irrespective of programming experience, should be able to read and understand exactly what is happening. For an example of how this can be useful, consider the following:
 
-ie: This example in Assembly:
+This example in Assembly:
 ```assembly
         extern _printf
         global _main
@@ -55,7 +55,7 @@ for x in range(0, 5):
     print(x)
 ```
 
-Which could potentially be this, in VerboseLang:
+Which could potentially be this, in Verboscript:
 ```
 start a counter at zero, then repeat the following five times:
     show the counter
