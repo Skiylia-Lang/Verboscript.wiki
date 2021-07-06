@@ -70,23 +70,34 @@ What about slightly more verbose?
 
 Issue on this topic can be found [here](../issues/7)
 
-single line comments
+single line comments:
+
 C:
-“// this is a comment”
+
+```c
+// this is a comment
+```
+
 Python:
-“# this is a comment”
+```python
+# this is a comment
+```
 
 Block (multi line) comments
-C:
-“/* this entire thing is a comment
 
-Every single line, in fact */“
+C:
+```c
+/* this entire thing is a comment
+Every single line, in fact */
+```
 Python:
-“ ‘’’ this entire thing is a comment
-Every single line in fact ‘’’ “
+```python
+‘’’ this entire thing is a comment
+Every single line in fact ‘’’
+```
 
 Verboscript:
 
-Line comment “Comment: this line is a comment”
+Line comment `Comment: this line is a comment`
 
 Block Comment: TBD
