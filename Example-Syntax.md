@@ -4,7 +4,7 @@ The following page lists example syntax, as well as a link to each issue that tr
 
 ## Numbers
 
-Issue on this topic can be found [here](#8)
+Issue on this topic can be found [here](../issues/8)
 
 numbers can be represented by their symbols, or their literal spelling:
 
@@ -32,7 +32,7 @@ ie: `six in binary` (0b110)
 
 ## Strings
 
-Issue on this topic can be found [here](#9)
+Issue on this topic can be found [here](../issues/9)
 
 How do we represent strings?
 
@@ -56,7 +56,7 @@ The Language should probably allow both symbol and literals, so that statements 
 
 ## Addition
 
-Issue on this topic can be found [here](#10)
+Issue on this topic can be found [here](../issues/10)
 
 following above, this should definitely allow:
 
