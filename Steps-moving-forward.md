@@ -14,6 +14,7 @@ We have python and .py, C and .c, Javascript and .js.
 
 What does this language have?
 
+Maybe `Verboscript` with the `.vrbo` extension?
 
 # Verbose, Verbose, Verbose
 
