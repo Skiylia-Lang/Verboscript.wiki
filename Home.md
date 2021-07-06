@@ -1,4 +1,6 @@
-Welcome to the VerboseLang wiki!
+Welcome to the Verboscript language wiki!
+
+(a contraction of "verbose" and "scripting language")
 
 Has anything been created?
 - No
