@@ -52,19 +52,35 @@ what about `"6"`?
 
 # Operations
 
-The Language should probably allow both symbol and literals, so that statements can be written either in english or maths
-
-## Addition
-
 Issue on this topic can be found [here](../issues/10)
 
+The Language should probably allow both symbol and literals, so that statements can be written either in english or maths
+
 following above, this should definitely allow:
+
+#### Addition
 
 `5 + 6`, and `5 plus 6`, and `5 add 6`
 
 What about slightly more verbose?
 
 `the addition of 5 with 6`, or `the sum of 5, 6, and 8`
+
+#### Subtraction
+
+`5 - 6`, `5 minus 6`
+
+#### Multiplication
+
+`5 * 6`, five times six`
+
+What about `five multiplied by six`?
+
+#### Division
+
+`5 / 6`, `5 divided by six`
+
+If we natively allow fractions in numbers, is `six over five` identical to declaring `1.2`?
 
 # Comments
 
