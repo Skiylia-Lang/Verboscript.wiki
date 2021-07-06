@@ -72,7 +72,7 @@ What about slightly more verbose?
 
 #### Multiplication
 
-`5 * 6`, five times six`
+`5 * 6`, `five times six`
 
 What about `five multiplied by six`?
 
@@ -81,6 +81,71 @@ What about `five multiplied by six`?
 `5 / 6`, `5 divided by six`
 
 If we natively allow fractions in numbers, is `six over five` identical to declaring `1.2`?
+
+# Variables
+
+Issue on this topic can be found [here](../issues/4)
+
+Languages without the ability to manipulate variables would be a touch lacking, so this is definitely a needed feature:
+
+## Declaration
+
+Python example:
+
+```python
+x = 5
+```
+
+C example:
+```c
+int x; x=5;
+```
+
+Verboscript idea:
+```
+store 5 in the variable called x
+
+make x have a value of 5
+```
+
+## Assignment
+
+Aditionally, languages support reassigning variables:
+
+python:
+
+```python
+x = "hello there"
+```
+
+example idea in verboscript:
+
+```
+set x to hello there
+```
+
+## Augmented assignment:
+
+Some languages also support assignment and modifying in place:
+
+python example:
+
+```python
+x = x + 5
+x = 6 * x
+
+#can be written as 
+
+x += 5
+x *= 6
+```
+
+which in verboscript could be:
+
+```
+add five to x
+multiply x by six
+```
 
 # Comments
 
