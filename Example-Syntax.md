@@ -65,3 +65,28 @@ following above, this should definitely allow:
 What about slightly more verbose?
 
 `the addition of 5 with 6`, or `the sum of 5, 6, and 8`
+
+# Comments
+
+Issue on this topic can be found [here](../issues/7)
+
+single line comments
+C:
+“// this is a comment”
+Python:
+“# this is a comment”
+
+Block (multi line) comments
+C:
+“/* this entire thing is a comment
+
+Every single line, in fact */“
+Python:
+“ ‘’’ this entire thing is a comment
+Every single line in fact ‘’’ “
+
+Verboscript:
+
+Line comment “Comment: this line is a comment”
+
+Block Comment: TBD
