@@ -257,8 +257,11 @@ Python: `a != b`, Verboscript: `a is not equal to b`
 #### Size
 
 Python: `a > b`, Verboscript: `a is greater than b`
+
 Python: `a >= b`, Verboscript: `a is greater than or equal to b`, or `a is greater or equal to b`
+
 Python: `a < b`, Verboscript: `a is less than b`
+
 Python: `a <= b`, Verboscript: `a is less than or equal to b`, or `a is less or equal to b`
 
 #### Logical and
@@ -288,6 +291,8 @@ Usefull for ensuring multiple things are true
 python: `!a`, verboscript: `not a`.
 
 ## Branches
+
+Issue on this topic can be found [here](../issues/12)
 
 These are language constructs that allow you to select different branches to execute
 
@@ -336,3 +341,127 @@ else, do this:
 ```
 
 both `otherwise` and `else` could be applicable.
+
+#### Elif statements
+
+These execute if the initial If was false, and can form an indefinitely long chain:
+
+Python:
+
+```python
+if x == 0:
+  print("x was zero")
+elif x == 2:
+  print("x was two")
+elif x == 7:
+  print("x was seven")
+elif x == 354:
+  print("x was three hundred and fifty four")
+else:
+  print("x was not any of the numbers listed")
+```
+
+Verboscript could instead make use of a modified version of the else command decided above:
+
+```
+if x is equal to zero, then do the following:
+  show "x" was zero.
+else, if x is equal to two, then do this:
+  show "x" was two.
+if x is instead equal to seven, then do this:
+  show "x" was seven.
+alternatively, if x is equal to three hundred and fifty four, then do this:
+  show "x" was three hundred and fifty four.
+otherwise, do this:
+  show "x" was not any of the numbers listed.
+```
+
+We can see three potential `elif` syntaxes, each of which have their own merits.
+
+## Loops
+
+Issue on this topic can be found [here](../issues/5)
+
+Rather than choosing a single block of code to execute, it can sometimes be helpful to repeat execution. The two most common methods are the `while` and `for` loops:
+
+#### While
+
+The while loop continues to execut its block, so long as the condition in the `while <condition>` is true. Many programmers create an infinite loop by setting this condition to true:
+
+Python:
+```python
+while true:
+    print(“loops up”)
+```
+
+This language:
+```
+repeat the following forever:
+    Show loops up.
+```
+
+or, if evaluating a condition:
+
+Python:
+```python
+while x == 2:
+    print(“loops up”)
+```
+
+This language:
+```
+repeat the following while x is equal to two:
+    Show loops up.
+```
+
+#### Until
+
+The slightly less well known equivalent of `while`, `until` instead continues executing while the condition is false:
+
+(modern languages like python and C do not have a direct anaglogue)
+```python
+while x != 2:
+  print(x)
+```
+
+verboscript:
+```
+repeat the following until x is equal to two:
+  show x.
+```
+
+#### For
+
+these will execute a defined number of times, or over an itterable sequence such as a list
+
+Python:
+```python
+for x in range(10):
+    print(x)
+
+# will show: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9
+```
+```python
+for x in ["hi there", "hello", 4, 65, "yo"]:
+    print(x)
+
+# will show: "hi there", "hello", 4, 65, "yo"
+```
+
+verboscript:
+```
+Start a counter at zero, and repeat the following ten times:
+    show the counter
+```
+or with an alternative order:
+```
+repeat the following ten times, with a counter starting at zero:
+    show the counter
+```
+and potential list for loops:
+```
+create a list called test, whose contents are: "hi there", "hello", 4, 65, "yo"
+repeat the following with each item from test:
+  show this item.
+```
+The above is a little clunky, as lists have not been considered for this language yet.
