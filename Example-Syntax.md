@@ -1,5 +1,7 @@
 The following page lists example syntax, as well as a link to each issue that tracks the changes:
 
+Example scripts are being generated using the syntax below. They can be found: [here](../wiki/Example-Scripts)
+
 # End of line character
 
 Python requires each line of code to be on it's own line, while languages like C and Java also use `;` to deliniate the end of a command.
