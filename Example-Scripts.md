@@ -15,6 +15,7 @@ print("hello world")
 Verboscript:
 ```verboscript
 show hello world.
+display hello world.
 ```
 
 # Fetch and display user input.
