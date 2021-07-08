@@ -19,7 +19,7 @@ Note: As verboscript is still a W.I.P, these are subject to change.
       The classic "hello world" to demonstrate how to write to the screen.
     </td>
     <td>
-<pre lang=verboscript>
+<pre lang=python>
 print("hello world")
 </pre>
     </td>
