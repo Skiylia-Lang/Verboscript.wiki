@@ -76,4 +76,31 @@ otherwise, do the following:
 </pre>
     </td>
   </tr>
+  <tr>
+    <td>
+      Compute the first 100 fibonachi numbers<br>using the recursive formula: x<sub>n</sub> = x<sub>n-1</sub> + x<sub>n-2</sub>
+    </td>
+    <td>
+<pre lang=python>
+first = 1
+second = 1
+<br>
+for x in range(100):
+    next = first + second
+    first = second
+    second = next
+    print(next)
+</pre>
+    </td>
+    <td>
+<pre lang=verboscript>
+set first and second equal to 1.
+<br>
+repeat the following one hundred times:
+    make next equal to first plus second.
+    set first equal to second, and second equal to next.
+    show next.
+</pre>
+    </td>
+  </tr>
 </table>
