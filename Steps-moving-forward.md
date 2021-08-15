@@ -95,14 +95,18 @@ Interpreted or compiled?
 
 - Pros/Cons: Compiled is faster, but interpreted is *much* simpler
 
+- Descision: The language will be interpreted
+
 
 Bytecode or Tree-Walk?
 
 - Bytecode: The language is read, and converted into a linear series of small instructions that can be executed very efficiently
 
-- Tree-Walk: The language is 
+- Tree-Walk: The language is divided into a search tree, where each branch dictates the subset of instructions related to the previous
 
 - Pros/Cons: Tree-Walk is easier to program, but Bytecode is much faster and requires much less memory
+
+- Descision: The language will utilise Bytecode
 
 
 Object oriented, Procedural, or Functional? [see this page for a whole sleuth of paradigms](https://en.wikipedia.org/wiki/Programming_paradigm)
