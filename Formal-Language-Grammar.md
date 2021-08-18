@@ -44,4 +44,10 @@ For a list of example syntax, including feature ideas and those that have not ye
 
 ### Keywords
 
+`None` - add the Null type
+
+`False` - Use the boolean false
+
 `show` - Display output to screen
+
+`True` - Use the boolean true
