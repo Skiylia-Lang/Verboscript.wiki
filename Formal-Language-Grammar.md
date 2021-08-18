@@ -34,6 +34,14 @@ For a list of example syntax, including feature ideas and those that have not ye
 
 `/` - Division
 
+### Datatypes
+
+`20.04` - Floats - numbers are represented with a characteristic and mantissa
+
+`True` - Booleans - Values are represented as Truthy or Falsey
+
+`None` - Null typing - A base value that corresponds to nothingness.
+
 ### Keywords
 
 `show` - Display output to screen
