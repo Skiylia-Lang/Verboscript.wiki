@@ -18,11 +18,23 @@ For a list of example syntax, including feature ideas and those that have not ye
 
 `'` - As above
 
+`=` - assignemnt (not implemented yet)
+
 `(` - Combining operations with high precedence (requires two either side)
 
 `)` - Closing the above
 
 `\t` - Indentation (or four spaces)
+
+#### Logical
+
+`!` - Logical not
+
+`==` - Equality
+
+`>` - Greater comparison
+
+`<` - Less than comparison
 
 #### Mathematical
 
@@ -51,3 +63,13 @@ For a list of example syntax, including feature ideas and those that have not ye
 `show` - Display output to screen
 
 `True` - Use the boolean true
+
+`Not` - invert the following boolean
+
+`Equals` - assignment
+
+`Equal to` - equality
+
+`Less than` - less comparitive
+
+`Greater than` - greater comparitive
